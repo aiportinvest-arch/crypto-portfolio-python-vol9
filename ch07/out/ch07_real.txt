@@ -1,0 +1,29 @@
+설계 구간 쌍 27개(A·B, 같은 코어·덮개·분기)
+연수익 위성 쪽이 높은 쌍: 25
+CER 위성 쪽이 높은 쌍: 11
+평균 연수익: 위성 0.408 / 없음 0.386
+평균 회전율: 위성 1.449 / 없음 0.877
+평균 최대낙폭: 위성 -0.651 / 없음 -0.646
+연수익이 오히려 낮았던 쌍: A K_CAP-O0, A K_CAP-OV
+
+보류(코인)·실거래(ETF): 연수익 / 변동성 / 낙폭 / CER / 회전율 / 상승·하락 포획
+A cand1 AW_G-OT-S0 holdout | +7.7% / 26.4% / -28.5% / +0.060 / 0.66 / 0.48·0.40
+A cand1 AW_G-OT-S0 live_etf | +16.0% / 33.0% / -34.3% / -0.018 / 0.87 / 0.76·0.66
+A cand2 AW_G-OT-SM holdout | +8.6% / 27.0% / -28.5% / +0.063 / 0.99 / 0.50·0.41
+A cand2 AW_G-OT-SM live_etf | +13.9% / 37.8% / -36.7% / -0.073 / 1.21 / 0.83·0.78
+B cand2 AW_C-OT-S0 holdout | +7.3% / 15.6% / -17.8% / +0.076 / 0.40 / 0.29·0.22
+B cand2 AW_C-OT-S0 live_etf | +17.4% / 20.1% / -19.6% / +0.116 / 0.56 / 0.46·0.31
+B cand1 AW_C-OT-SM holdout | +7.9% / 16.2% / -17.8% / +0.079 / 0.61 / 0.31·0.24
+B cand1 AW_C-OT-SM live_etf | +15.8% / 24.1% / -22.7% / +0.079 / 0.78 / 0.53·0.42
+B cand3 AW_C-O0-SM holdout | +4.3% / 23.8% / -32.6% / +0.030 / 0.45 / 0.46·0.41
+B cand3 AW_C-O0-SM live_etf | +13.0% / 26.1% / -30.0% / +0.047 / 0.49 / 0.56·0.51
+B static AW_C-O0-S0 holdout | +4.1% / 23.5% / -32.6% / +0.030 / 0.28 / 0.44·0.40
+B static AW_C-O0-S0 live_etf | +14.8% / 22.5% / -27.1% / +0.085 / 0.27 / 0.50·0.40
+
+채택 판정(adoption_v2.csv)
+A cand1 AW_G OT S0 0.179 0.072 True True 채택
+A cand2 AW_G OT SM 0.182 0.016 True True 
+A cand3 AW_H OT S0 0.232 0.086 True True 
+B cand1 AW_C OT SM 0.048 -0.006 True False 
+B cand2 AW_C OT S0 0.046 0.031 True True 채택
+B cand3 AW_C O0 SM -0.0 -0.039 False False 

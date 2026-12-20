@@ -1,0 +1,15 @@
+① 기본 json.dump   : {"vol30": 0.52, "ret1y": NaN, "ratio": Infinity}
+   allow_nan=False  : ValueError - Out of range float values are not JSON compliant: nan
+   numpy 정수 그대로 : TypeError - Object of type int64 is not JSON serializable
+   _clean 뒤 쓰기    : {"vol30": 0.52, "ret1y": null, "ratio": null, "n": 729, "skew": -0.25}
+
+② {"vol30": 0.52} → 통과
+② {"vol30": NaN} → 막음 NaN
+② {"ratio": Infinity} → 막음 Infinity
+
+③ 파일 | 단순 포함 | 숫자 경계
+   risk.json | - | -
+   leak.json | 걸림 | 걸림
+   underwater.json | 걸림 | -
+   fan.json | 걸림 | -
+   찾는 문자열: ['61234,', '61234.5', '61234.50']

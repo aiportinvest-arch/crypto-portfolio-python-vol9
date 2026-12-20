@@ -1,0 +1,19 @@
+경우                          지문 앞 16자리         LF 파일과 같은가
+파일 바이트(LF)                  3052c1a57ac06543  예
+파일 바이트(CRLF)                25d19b015febd62d  아니오
+키 순서만 바꾼 파일                 3428013601262de1  아니오
+canon(원래 사전)                4c8fed6a73fb62c4  아니오
+canon(CRLF 파일을 다시 읽음)       4c8fed6a73fb62c4  아니오
+canon(키 순서만 바꿈)             4c8fed6a73fb62c4  아니오
+canon(비용 0.3%→0.31%)        aa3db415707ea005  아니오
+
+canon 끼리 같은가(원래·CRLF·키 순서): True
+{"seq": 1, "spec": "예시", "sha256_16": "3052c1a57ac06543", "N": 16, "note": "결과 보기 전"}
+{"seq": 2, "event": "보류 구간 한 번 열기", "N_added": 0}
+
+자료 기준일         표본 밖 일수  상태               점검
+2026-06-30        -133  evaluation pending 기준일이 등록일보다 앞섬
+2026-11-12           2  evaluation pending 
+2027-06-30         232  evaluation pending 
+2028-10-30         720  due                
+2028-11-09         730  due                

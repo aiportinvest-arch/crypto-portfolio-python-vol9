@@ -1,0 +1,32 @@
+== 사양 파일: 파일 바이트 해시 / 줄바꿈을 LF로 바꾼 해시 / 장부 값 ==
+spec_v1: 5f3a61bba3489e03  LF 5f3a61bba3489e03  장부 5f3a61bba3489e03  책 5f3a61bba3489e03  일치 True  CRLF 0줄
+spec_v2: 3cc2b4fb42c11ae9  LF 7907d385500ea47d  장부 3cc2b4fb42c11ae9  책 3cc2b4fb42c11ae9  일치 True  CRLF 242줄
+spec_v3: ffd7f45a41981e45  LF 1d10e0cb7b79c614  장부 ffd7f45a41981e45  책 ffd7f45a41981e45  일치 True  CRLF 197줄
+
+== 시험 엔진 ==
+sim/engine.py 지금 546dfc7a4b7420b4 / 책(정정 후) 546dfc7a4b7420b4 / 장부 1번 줄(첫 봉인) 427872303315a936
+지금 사본이 정정 후 엔진과 같은가: True
+
+== 시험 장부 ==
+1 spec_v1  N 88
+2 spec_v2  N 164
+3  보류 구간 한 번 열기(상위 3 + 정적 + 비교 행) N +0
+4  엔진 정정: 현물 ETF 수단 행의 거래 비용이 코인 0.3% N +0
+5 spec_v3  N 188
+6  2부 보류 구간 한 번 열기(spec_v3 상위 3 + 단순  N +0
+
+== 보류 구간 잠금 표시 ==
+holdout.LOCK 'opened once'
+aw_holdout.LOCK 'opened once'
+
+== 채점 스크립트에서 잠금을 다루는 줄 ==
+run_holdout_live.py:1: """설계 순위 상위 3(중복 묶음) + 같은 코어 정적 + BTC 보유 + 위험 균등 비교 행을 보류·실거래 구간에서 채점. 보
+run_holdout_live.py:7: LOCK = B / "results/holdout.LOCK"
+run_holdout_live.py:8: if False: pass
+run_aw.py:7: R = B / "results"; LOCK = R / "aw_holdout.LOCK"
+run_aw.py:8: if LOCK.exists(): raise SystemExit("보류 구간은 이미 열렸습니다")
+run_aw.py:37: H = pd.DataFrame(out); H.to_csv(R / "aw_holdout_live_v3.csv", index=Fals
+
+== 사이트 사전 등록부(책용 빌드) ==
+자료 기준일 2026-06-30 / 등록일 2026-11-10 / 표본 밖 일수 -133 / 상태 evaluation pending
+가설: H1 voltarget·max_drawdown, H2 voltarget·sharpe_rf0, H3 regime·avg_pairwise_corr_90d
